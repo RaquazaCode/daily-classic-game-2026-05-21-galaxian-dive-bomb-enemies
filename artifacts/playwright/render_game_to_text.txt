@@ -1,0 +1,36 @@
+{
+  "mode": "running",
+  "score": 2466,
+  "bestScore": 2466,
+  "waveNumber": 1,
+  "waveClears": 1,
+  "lives": 3,
+  "weaponMode": "single",
+  "dualMeter": 23.8,
+  "dualBursts": 9,
+  "enemyCount": 0,
+  "diveCount": 0,
+  "shotsFired": 25,
+  "hits": 12,
+  "accuracy": 0.48,
+  "combo": 12,
+  "lastWaveBonus": 494,
+  "statusLine": "Sector 1 cleared. Formation reloading.",
+  "player": {
+    "x": 828,
+    "y": 636,
+    "respawnMs": 0
+  },
+  "enemies": [],
+  "recentEvents": [
+    "Diver 1-0-2 broke formation.",
+    "Formation bug 1-2-0 +122.",
+    "Dive pickup 1-0-2 +240.",
+    "Weapon toggle: dual mode.",
+    "Formation bug 1-1-4 +152.",
+    "Dual burst 9 launched.",
+    "Weapon toggle: single mode.",
+    "Formation bug 1-0-4 +192.",
+    "Sector 1 clear bonus +494."
+  ]
+}

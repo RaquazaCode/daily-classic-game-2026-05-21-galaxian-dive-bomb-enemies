@@ -1,0 +1,30 @@
+{
+  "mode": "title",
+  "score": 0,
+  "bestScore": 2466,
+  "waveNumber": 0,
+  "waveClears": 0,
+  "lives": 3,
+  "weaponMode": "single",
+  "dualMeter": 100,
+  "dualBursts": 0,
+  "enemyCount": 0,
+  "diveCount": 0,
+  "shotsFired": 0,
+  "hits": 0,
+  "accuracy": 1,
+  "combo": 0,
+  "lastWaveBonus": 0,
+  "statusLine": "Press Start or Enter to launch the squadron.",
+  "player": {
+    "x": 460,
+    "y": 636,
+    "respawnMs": 0
+  },
+  "enemies": [],
+  "recentEvents": [
+    "Enter starts the run.",
+    "Arrow keys or A/D strafe the ship.",
+    "Space fires. X toggles the dive-bomb option. P pauses and R resets."
+  ]
+}

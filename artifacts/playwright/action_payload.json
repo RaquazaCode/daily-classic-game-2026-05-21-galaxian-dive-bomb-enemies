@@ -1,0 +1,24 @@
+[
+  {
+    "buttons": [
+      "left_mouse_button"
+    ],
+    "mouse_x": 226,
+    "mouse_y": 822,
+    "frames": 1
+  },
+  {
+    "buttons": [],
+    "mouse_x": 226,
+    "mouse_y": 822,
+    "frames": 20
+  },
+  {
+    "buttons": [
+      "left_mouse_button"
+    ],
+    "mouse_x": 384,
+    "mouse_y": 822,
+    "frames": 1
+  }
+]

@@ -1,0 +1,117 @@
+{
+  "mode": "running",
+  "score": 548,
+  "bestScore": 548,
+  "waveNumber": 1,
+  "waveClears": 0,
+  "lives": 3,
+  "weaponMode": "dual",
+  "dualMeter": 65.88,
+  "dualBursts": 3,
+  "enemyCount": 8,
+  "diveCount": 1,
+  "shotsFired": 6,
+  "hits": 4,
+  "accuracy": 0.67,
+  "combo": 4,
+  "lastWaveBonus": 0,
+  "statusLine": "Combo 4. Keep the formation collapsing.",
+  "player": {
+    "x": 690,
+    "y": 636,
+    "respawnMs": 0
+  },
+  "enemies": [
+    {
+      "id": "1-0-1",
+      "slotRow": 0,
+      "slotCol": 1,
+      "x": 322,
+      "y": 118,
+      "status": "formation",
+      "points": 180,
+      "color": "#f94144"
+    },
+    {
+      "id": "1-0-2",
+      "slotRow": 0,
+      "slotCol": 2,
+      "x": 408,
+      "y": 118,
+      "status": "formation",
+      "points": 180,
+      "color": "#f94144"
+    },
+    {
+      "id": "1-0-3",
+      "slotRow": 0,
+      "slotCol": 3,
+      "x": 494,
+      "y": 118,
+      "status": "formation",
+      "points": 180,
+      "color": "#f94144"
+    },
+    {
+      "id": "1-0-4",
+      "slotRow": 0,
+      "slotCol": 4,
+      "x": 580,
+      "y": 118,
+      "status": "formation",
+      "points": 180,
+      "color": "#f94144"
+    },
+    {
+      "id": "1-1-1",
+      "slotRow": 1,
+      "slotCol": 1,
+      "x": 322,
+      "y": 184,
+      "status": "formation",
+      "points": 140,
+      "color": "#f9c74f"
+    },
+    {
+      "id": "1-1-4",
+      "slotRow": 1,
+      "slotCol": 4,
+      "x": 580,
+      "y": 184,
+      "status": "formation",
+      "points": 140,
+      "color": "#f9c74f"
+    },
+    {
+      "id": "1-2-0",
+      "slotRow": 2,
+      "slotCol": 0,
+      "x": 236,
+      "y": 250,
+      "status": "formation",
+      "points": 110,
+      "color": "#43aa8b"
+    },
+    {
+      "id": "1-2-5",
+      "slotRow": 2,
+      "slotCol": 5,
+      "x": 719.44,
+      "y": 288.1,
+      "status": "diving",
+      "points": 110,
+      "color": "#43aa8b"
+    }
+  ],
+  "recentEvents": [
+    "Sector 1 launched with 12 bugs and full dual reserves.",
+    "Weapon toggle: dual mode.",
+    "Dual burst 1 launched.",
+    "Formation bug 1-2-3 +122.",
+    "Formation bug 1-2-2 +122.",
+    "Diver 1-2-5 broke formation.",
+    "Dual burst 3 launched.",
+    "Formation bug 1-1-3 +152.",
+    "Formation bug 1-1-2 +152."
+  ]
+}
